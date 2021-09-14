@@ -1,5 +1,6 @@
-## Important Commands for Packet Tracer
+# Important Commands for Packet Tracer
 
+## Switch Commands
 * Let's you configure multiple ports at one time
 ```
 interface range FastEthernet 0/x-y
