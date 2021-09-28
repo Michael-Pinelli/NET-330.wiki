@@ -1,7 +1,7 @@
 # Setting up NAT
 
 ## Configuring Static NAT
-* Select the interface you want to use as the inside Ex: ```interface FastEthernet 0/0```
+* Select the interface you want to use as the inside Ex: ```interface _FastEthernet_ 0/0```
 * Assign it to be the inside of the network Ex: ```ip nat inside```
 * Do the same for outside, except use ```ip nat outside``` on the outside interface
 * Create the rule with ```ip nat inside source static _internal-ip_ _external-ip_```
