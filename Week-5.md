@@ -8,7 +8,7 @@
 
 ## Configuring PAT
 * Use the steps above to configure your inside and outside interfaces
-* Create an address pool Ex: ```ip nat pool _pool-name_ _starting-pool-address_ _last-pool-address_ netmask _netmask_``````
+* Create an address pool Ex: ```ip nat pool _pool-name_ _starting-pool-address_ _last-pool-address_ netmask _netmask_```
 * Create an access list Ex: ```access-list 1 permit _internal-ip_ _wild-card-ip_```
 * Assign pool and access list to interface Ex: ```ip nat inside source list 1 pool _pool-name_ overload```
 
